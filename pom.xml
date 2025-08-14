@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.foodproject</groupId>
-	<artifactId>fooddelivery</artifactId>
+	<artifactId>bookstore</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>fooddelivery</name>
+	<name>bookstore</name>
 	<description>Demo project for Spring Boot</description>
 	<url/>
 	<licenses>

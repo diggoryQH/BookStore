@@ -613,7 +613,7 @@ btnAddProductIn.addEventListener("click", (e) => {
     let moTa = document.getElementById("mo-ta").value;
     let categoryText = document.getElementById("chon-mon").value;
     if(tenMon == "" || price == "" || moTa == "") {
-        toast({ title: "Chú ý", message: "Vui lòng nhập đầy đủ thông tin món!", type: "warning", duration: 3000, });
+        toast({ title: "Chú ý", message: "Vui lòng nhập đầy đủ thông tin sản phẩm!", type: "warning", duration: 3000, });
     } else {
         if(isNaN(price)) {
             toast({ title: "Chú ý", message: "Giá phải ở dạng số!", type: "warning", duration: 3000, });
@@ -685,7 +685,7 @@ function setDefaultValue() {
     document.getElementById("ten-mon").value = "";
     document.getElementById("gia-moi").value = "";
     document.getElementById("mo-ta").value = "";
-    document.getElementById("chon-mon").value = "Món chay";
+    document.getElementById("chon-mon").value = "Khác";
 }
 
 // Open Popup Modal

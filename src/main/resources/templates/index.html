@@ -49,7 +49,7 @@
             <div class="header-logo">
               <a href="">
                 <img
-                  src="./assets/img/vy-food.png"
+                  src="./assets/img/logo.png"
                   alt=""
                   class="header-logo-img"
                 />
@@ -64,7 +64,7 @@
               <input
                 type="text"
                 class="form-search-input"
-                placeholder="Tìm kiếm món ăn..."
+                placeholder="Tìm kiếm sản phẩm..."
                 oninput="searchProducts()"
               />
               <button type="button" class="filter-btn">
@@ -129,26 +129,26 @@
           <li class="menu-list-item">
             <a href="" class="menu-link">Trang chủ</a>
           </li>
-          <li class="menu-list-item" onclick="showCategory('Món chay')">
-            <a href="javascript:;" class="menu-link">Món chay</a>
+          <li class="menu-list-item" onclick="showCategory('Khoa học viễn tưởng')">
+            <a href="javascript:;" class="menu-link">Khoa học viễn tưởng</a>
           </li>
-          <li class="menu-list-item" onclick="showCategory('Món mặn')">
-            <a href="javascript:;" class="menu-link">Món mặn</a>
+          <li class="menu-list-item" onclick="showCategory('Trinh thám')">
+            <a href="javascript:;" class="menu-link">Trinh thám</a>
           </li>
-          <li class="menu-list-item" onclick="showCategory('Món lẩu')">
-            <a href="javascript:;" class="menu-link">Món lẩu</a>
+          <li class="menu-list-item" onclick="showCategory('Self-Help')">
+            <a href="javascript:;" class="menu-link">Self-Help</a>
           </li>
-          <li class="menu-list-item" onclick="showCategory('Món ăn vặt')">
-            <a href="javascript:;" class="menu-link">Món ăn vặt</a>
+          <li class="menu-list-item" onclick="showCategory('Lãng mạn')">
+            <a href="javascript:;" class="menu-link">Lãng mạn</a>
           </li>
-          <li class="menu-list-item" onclick="showCategory('Món tráng miệng')">
-            <a href="javascript:;" class="menu-link">Món tráng miệng</a>
+          <li class="menu-list-item" onclick="showCategory('Truyện tranh')">
+            <a href="javascript:;" class="menu-link">Truyện tranh</a>
           </li>
-          <li class="menu-list-item" onclick="showCategory('Nước uống')">
-            <a href="javascript:;" class="menu-link">Nước uống</a>
+          <li class="menu-list-item" onclick="showCategory('Tiểu thuyết')">
+            <a href="javascript:;" class="menu-link">Tiểu thuyết</a>
           </li>
-          <li class="menu-list-item" onclick="showCategory('Món khác')">
-            <a href="javascript:;" class="menu-link">Món khác</a>
+          <li class="menu-list-item" onclick="showCategory('Khác')">
+            <a href="javascript:;" class="menu-link">Khác</a>
           </li>
         </ul>
       </div>
@@ -162,13 +162,14 @@
             id="advanced-search-category-select"
             onchange="searchProducts()"
           >
-            <option value="">Tất cả</option>
-            <option value="1">Món chay</option>
-            <option value="2">Món mặn</option>
-            <option value="3">Món lẩu</option>
-            <option value="4">Món ăn vặt</option>
-            <option value="5">Món tráng miệng</option>
-            <option value="6">Nước uống</option>
+            <option value="0">Tất cả</option>
+            <option value="1">Khoa học viễn tưởng</option>
+            <option value="2">Trinh Thám</option>
+            <option value="3">Self-Help</option>
+            <option value="4">Lãng mạn</option>
+            <option value="5">Truyện tranh</option>
+            <option value="6">Tiểu thuyết</option>
+            <option value="7">Khác</option>
           </select>        
         </div>
         <div class="advanced-search-price">
@@ -210,7 +211,7 @@
       <div class="container" id="trangchu">
         <div class="home-slider">
           <!-- <img src="./assets/img/banner-1.png" alt=""> -->
-          <img src="./assets/img/banner-2.png" alt="" />
+          <img src="./assets/img/banner-1.png" alt="" />
           <!-- <img src="./assets/img/banner-3.png" alt="">
                 <img src="./assets/img/banner-4.png" alt="">
                 <img src="./assets/img/banner-5.png" alt=""> -->
@@ -230,7 +231,7 @@
               <i class="fa-light fa-shield-heart"></i>
             </div>
             <div class="home-service-item-content">
-              <h4 class="home-service-item-content-h">SẢN PHẨM AN TOÀN</h4>
+              <h4 class="home-service-item-content-h">SẢN PHẨM CHÍNH HÃNG</h4>
               <p class="home-service-item-content-desc">Cam kết chất lượng</p>
             </div>
           </div>
@@ -256,7 +257,7 @@
           </div>
         </div>
         <div class="home-title-block" id="home-title">
-          <h2 class="home-title">Khám phá thực đơn của chúng tôi</h2>
+          <h2 class="home-title">Khám phá cửa hàng của chúng tôi</h2>
         </div>
         <div class="home-products" id="home-products"></div>
         <div class="page-nav">
@@ -417,7 +418,7 @@
                   id="fullname"
                   name="fullname"
                   type="text"
-                  placeholder="VD: Nguyễn Viết Quyền"
+                  placeholder="VD: Ngụy Quang Hùng"
                   class="form-control"
                 />
                 <span class="form-message-name form-message"></span>
@@ -670,7 +671,7 @@
           </div>
           <div class="cart-footer-payment">
             <button class="them-mon">
-              <i class="fa-regular fa-plus"></i> Thêm món
+              <i class="fa-regular fa-plus"></i> Thêm sản phẩm
             </button>
             <button class="thanh-toan disabled">Thanh toán</button>
           </div>
@@ -722,8 +723,7 @@
               <h3 class="widget-title">Về chúng tôi</h3>
               <div class="widget-row-col-content">
                 <p>
-                  My Food là thương hiệu được thành lập vào năm 2024 với tiêu
-                  chí đặt chất lượng sản phẩm lên hàng đầu.
+                  Bookie là tiệm sách mang phong cách hiện đại – kỳ ảo, nơi bạn có thể khám phá mỗi ngày một cuốn sách đầy cảm hứng. Với không gian yên tĩnh và thiết kế giàu tính thẩm mỹ, Bookie không chỉ là nơi bán sách, mà còn là điểm hẹn của tri thức, sáng tạo và đam mê đọc sách.
                 </p>
               </div>
               <div class="widget-social">
@@ -761,7 +761,7 @@
                 <li class="widget-contact-item">
                   <a href="">
                     <i class="fa-regular fa-arrow-right"></i>
-                    <span>Thực đơn</span>
+                    <span>Sách</span>
                   </a>
                 </li>
                 <li class="widget-contact-item">
@@ -785,36 +785,36 @@
               </ul>
             </div>
             <div class="widget-row-col">
-              <h3 class="widget-title">Thực đơn</h3>
+              <h3 class="widget-title">Sách</h3>
               <ul class="widget-contact">
                 <li class="widget-contact-item">
                   <a href="">
                     <i class="fa-regular fa-arrow-right"></i>
-                    <span>Điểm tâm</span>
+                    <span>Sci-fi</span>
                   </a>
                 </li>
                 <li class="widget-contact-item">
                   <a href="">
                     <i class="fa-regular fa-arrow-right"></i>
-                    <span>Món chay</span>
+                    <span>Detective</span>
                   </a>
                 </li>
                 <li class="widget-contact-item">
                   <a href="">
                     <i class="fa-regular fa-arrow-right"></i>
-                    <span>Món mặn</span>
+                    <span>Self-Help</span>
                   </a>
                 </li>
                 <li class="widget-contact-item">
                   <a href="">
                     <i class="fa-regular fa-arrow-right"></i>
-                    <span>Nước uống</span>
+                    <span>Romance</span>
                   </a>
                 </li>
                 <li class="widget-contact-item">
                   <a href="">
                     <i class="fa-regular fa-arrow-right"></i>
-                    <span>Tráng miệng</span>
+                    <span>Comic</span>
                   </a>
                 </li>
               </ul>
@@ -837,7 +837,7 @@
                   <div class="contact-content contact-item-phone">
                     <span>0123 456 789</span>
                     <br />
-                    <span>0987 654 321</span>
+                    <span>0379 494 974</span>
                   </div>
                 </div>
                 <div class="contact-item">
@@ -845,8 +845,8 @@
                     <i class="fa-regular fa-envelope"></i>
                   </div>
                   <div class="contact-content conatct-item-email">
-                    <span>abc@domain.com</span><br />
-                    <span>infoabc@domain.com</span>
+                    <span>diggory@store.com</span><br />
+                    <span>bookie@ptit.com</span>
                   </div>
                 </div>
               </div>
@@ -858,7 +858,7 @@
     <div class="copyright-wrap">
       <div class="container">
         <div class="copyright-content">
-          <p>Copyright 2024 My Food. All Rights Reserved.</p>
+          <p>Copyright 2025 Bookie. All Rights Reserved.</p>
         </div>
       </div>
     </div>
@@ -902,65 +902,13 @@
                         --fa-secondary-color: palevioletred;
                       "
                     ></i>
-                    Tự đến lấy
+                    Nhận trực tiếp tại cửa hàng
                   </button>
                 </div>
               </div>
               <div class="content-group">
                 <p class="checkout-content-label">Ngày giao hàng</p>
                 <div class="date-order"></div>
-              </div>
-              <div class="content-group chk-ship" id="giaotannoi-group">
-                <p class="checkout-content-label">Thời gian giao hàng</p>
-                <div class="delivery-time">
-                  <input
-                    type="radio"
-                    name="giaongay"
-                    id="giaongay"
-                    class="radio"
-                  />
-                  <label for="giaongay">Giao ngay khi xong</label>
-                </div>
-                <div class="delivery-time">
-                  <input
-                    type="radio"
-                    name="giaongay"
-                    id="deliverytime"
-                    class="radio"
-                  />
-                  <label for="deliverytime">Giao vào giờ</label>
-                  <select class="choise-time">
-                    <option data-hours="08" value="08:00" selected="selected">
-                      08:00 - 09:00
-                    </option>
-
-                    <option data-hours="09" value="09:00">09:00 - 10:00</option>
-
-                    <option data-hours="10" value="10:00">10:00 - 11:00</option>
-
-                    <option data-hours="11" value="11:00">11:00 - 12:00</option>
-
-                    <option data-hours="12" value="12:00">12:00 - 13:00</option>
-
-                    <option data-hours="13" value="13:00">13:00 - 14:00</option>
-
-                    <option data-hours="14" value="14:00">14:00 - 15:00</option>
-
-                    <option data-hours="15" value="15:00">15:00 - 16:00</option>
-
-                    <option data-hours="16" value="16:00">16:00 - 17:00</option>
-
-                    <option data-hours="17" value="17:00">17:00 - 18:00</option>
-
-                    <option data-hours="18" value="18:00">18:00 - 19:00</option>
-
-                    <option data-hours="19" value="19:00">19:00 - 20:00</option>
-
-                    <option data-hours="20" value="20:00">20:00 - 21:00</option>
-
-                    <option data-hours="21" value="21:00">21:00 - 22:00</option>
-                  </select>
-                </div>
               </div>
               <div class="content-group" id="tudenlay-group">
                 <p class="checkout-content-label">Lấy hàng tại chi nhánh</p>
@@ -983,7 +931,7 @@
                     class="radio"
                   />
                   <label for="chinhanh-2"
-                    >Học viện Công nghệ Bưu Chính Viễn Thông 2</label
+                    >Học viện Công nghệ Bưu Chính Viễn Thông cơ sỏ Ngọc Trục</label
                   >
                 </div>
               </div>
